@@ -1,0 +1,5 @@
+<resources>
+    <!-- ألوان التطبيق -->
+    <color name="brand_teal">#FF0E8074</color>
+    <color name="launch_bg">#FFF6F8F8</color>
+</resources>
