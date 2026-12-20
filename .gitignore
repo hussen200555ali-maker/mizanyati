@@ -13,14 +13,21 @@ coverage/
 .vscode/
 *.iml
 
-# Platform folders are generated locally with `flutter create .`
-# (kept out of VCS on purpose; see README for the one-time setup step)
-android/
+# منصات غير مستهدفة في v1.0 (أندرويد أولاً — مجلد android/ مُرسى في المستودع)
 ios/
 web/
 windows/
 linux/
 macos/
+
+# Android signing — لا تُرفع مفاتيح التوقيع أبداً
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
+
+# Gradle
+.gradle/
+local.properties
 
 # Miscellaneous
 *.log
